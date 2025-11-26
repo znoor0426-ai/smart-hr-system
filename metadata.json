@@ -1,0 +1,7 @@
+{
+  "name": "TalentAI - HR Automation System",
+  "description": "An end-to-end AI-powered hiring platform that automates CV screening, scoring, and conducts real-time voice interviews using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
